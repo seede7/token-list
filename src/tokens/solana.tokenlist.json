@@ -184615,6 +184615,19 @@
       "tags": [
         "social-token"
       ]
+    },
+    {
+      "chainId": 101,
+      "address": "mntPWCgeSkAE2rJMvDN9D454PmVsMKGtz7VFBRDf4n6",
+      "symbol": "SEDR",
+      "name": "Seedr Coin",
+      "decimals": 9,
+      "logoURI": "https://cyan-definite-lemur-974.mypinata.cloud/ipfs/bafkreibxgy7ekpkzgp4opgfm7zouwadbyffnqhhwxrps5oyejsdz4myz4e",
+      "tags": [
+        "utility",
+        "torrent",
+        "web3"
+      ]
     }
   ],
   "version": {
